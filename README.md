@@ -129,7 +129,7 @@ flowchart LR
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#39](https://github.com/3MaheshKadam/incident-investigator/pull/39) in [3MaheshKadam/incident-investigator](https://github.com/3MaheshKadam/incident-investigator)
+1. 🎉 Merged PR [#39](https://github.com/3MaheshKadam/incident-investigator/pull/39) in [3MaheshKadam/incident-investigator](https://github.com/3MaheshKadam/incident-investigator)
 <!--END_SECTION:activity-->
 
 <p align="center">
